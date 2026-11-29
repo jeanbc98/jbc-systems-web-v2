@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JBC SYSTEMS — Soluciones Tecnológicas Inteligentes</title>
+  
+  <!-- Tipografías futuristas y modernas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Enlace a nuestra hoja de estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="navbar">
+    <div class="contenedor navbar-contenido">
+      <a href="#inicio" class="marca">
+        <!-- Contenedor del Logo -->
+        <div class="logo-mini" id="logoNavbar">
+          <svg viewBox="0 0 100 100" class="escudo-svg">
+            <polygon points="50,5 93,28 85,78 50,95 15,78 7,28" fill="#131633" stroke="#8B2CE2" stroke-width="6"/>
+            <text x="50" y="54" text-anchor="middle" fill="#FFFFFF" font-family="Orbitron" font-weight="900" font-size="24">JBC</text>
+            <text x="50" y="74" text-anchor="middle" fill="#38BDF8" font-family="Rajdhani" font-weight="700" font-size="14">&lt;/&gt;</text>
+          </svg>
+        </div>
+        <div class="marca-textos">
+          <span class="marca-titulo">JBC <span class="texto-purpura">SYSTEMS</span></span>
+          <span class="marca-subtitulo">SOLUCIONES TECNOLÓGICAS INTELIGENTES &lt;/&gt;</span>
+        </div>
+      </a>
+
+      <nav class="enlaces-nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#combos">Combos</a>
+        <a href="#cotizador">Cotizador</a>
+        <a href="#garantia">Garantía</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+
+      <a href="#" class="btn-neon btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, necesito soporte técnico para mi PC.">
+        💬 Cotizar por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- SECCIÓN PRINCIPAL (HERO) -->
+  <section class="hero" id="inicio">
+    <div class="particulas-fondo"></div>
+    <div class="contenedor hero-grid">
+      
+      <!-- Columna Izquierda: Textos y Botones -->
+      <div class="hero-info">
+        <div class="insignia-neon">⚡ SOPORTE PRESENCIAL Y REMOTO • 100% GARANTIZADO</div>
+        <h1>
+          Tu PC o Laptop <span class="texto-degradado">como nueva</span> hoy mismo
+        </h1>
+        <p class="hero-descripcion">
+          Formateo profesional, instalación de Windows (7, 8.1, 10 y 11), Office y programas esenciales, optimización extrema de velocidad y protección antivirus oficial.
+        </p>
+
+        <div class="hero-botones">
+          <a href="#cotizador" class="btn-neon">🛠️ Armar mi Cotización</a>
+          <a href="#combos" class="btn-secundario">Ver Combos Económicos</a>
+        </div>
+
+        <div class="hero-beneficios">
+          <span>🛡️ Respaldo seguro de tus archivos</span>
+          <span>🚀 Entrega rápida en 1 a 2 horas</span>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: Emblema Principal + Diagnóstico Rápido -->
+      <div class="hero-visual">
+        <div class="marco-emblema" id="contenedorLogoPrincipal">
+          <svg viewBox="0 0 320 300" class="emblema-principal-svg" id="svgPrincipal">
+            <defs>
+              <linearGradient id="gradEscudo" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8B2CE2" />
+                <stop offset="50%" stop-color="#D946EF" />
+                <stop offset="100%" stop-color="#38BDF8" />
+              </linearGradient>
+            </defs>
+            <!-- Escudo exterior estilo Esports -->
+            <polygon points="160,12 295,65 270,225 160,288 50,225 25,65" fill="#111328" stroke="url(#gradEscudo)" stroke-width="6"/>
+            <circle cx="160" cy="115" r="72" fill="#181B38" stroke="#D946EF" stroke-width="3"/>
+            <!-- Icono técnico central -->
+            <rect x="115" y="85" width="90" height="56" rx="8" fill="#0A0B1A" stroke="#38BDF8" stroke-width="4"/>
+            <text x="160" y="121" text-anchor="middle" fill="#38BDF8" font-family="Orbitron" font-weight="800" font-size="24">&lt;/&gt;</text>
+            <rect x="102" y="143" width="116" height="8" rx="4" fill="#8B2CE2"/>
+            <!-- Tipografía del Logo -->
+            <text x="160" y="198" text-anchor="middle" fill="#FFFFFF" font-family="Orbitron" font-weight="900" font-size="44" letter-spacing="3">JBC</text>
+            <text x="160" y="226" text-anchor="middle" fill="#D946EF" font-family="Orbitron" font-weight="800" font-size="20" letter-spacing="4">SYSTEMS</text>
+            <text x="160" y="250" text-anchor="middle" fill="#94A3B8" font-family="Rajdhani" font-weight="700" font-size="11" letter-spacing="1.5">SOLUCIONES TECNOLÓGICAS INTELIGENTES</text>
+          </svg>
+        </div>
+
+        <!-- Tarjeta de Diagnóstico Rápido -->
+        <div class="tarjeta-diagnostico">
+          <h3>¿Qué problema tiene tu equipo?</h3>
+          <p>Selecciona un síntoma para pedir ayuda directa:</p>
+          <div class="lista-sintomas">
+            <a href="#" class="btn-sintoma btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, mi PC está muy lenta y se traba. Necesito optimizarla.">
+              🐢 Mi PC está muy lenta o se congela
+            </a>
+            <a href="#" class="btn-sintoma btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, necesito formatear mi equipo e instalar Windows y programas.">
+              💿 Necesito formateo e instalación de Windows
+            </a>
+            <a href="#" class="btn-sintoma btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, creo que mi computadora tiene virus o publicidad molesta.">
+              🦠 Tiene virus o necesita antivirus
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE SERVICIOS INDIVIDUALES -->
+  <section class="seccion" id="servicios">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <span class="subtitulo-seccion">CATÁLOGO TÉCNICO</span>
+        <h2>Nuestros Servicios Especializados</h2>
+        <p>Soluciones completas de software para dejar tu computadora rápida, limpia y lista para trabajar o estudiar.</p>
+      </div>
+
+      <div class="grid-servicios">
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">🪟</div>
+          <h3>Formateo e Instalación de Windows</h3>
+          <p>Instalación limpia desde cero de <strong>Windows 11, Windows 10, Windows 8.1 o Windows 7</strong> (ediciones Home o Pro según el hardware de tu equipo). Incluye controladores (drivers) actualizados.</p>
+        </article>
+
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">📦</div>
+          <h3>Instalación de Aplicaciones</h3>
+          <p>Instalamos y dejamos operativos <strong>Microsoft Office</strong> (Word, Excel, PowerPoint), navegadores, lectores PDF, WinRAR, reproductores multimedia, Zoom y utilidades esenciales.</p>
+        </article>
+
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">⚡</div>
+          <h3>Optimización y Aceleración</h3>
+          <p>Limpieza profunda de archivos basura, desactivación de procesos pesados al inicio, configuración de rendimiento en Windows y diagnóstico de salud de disco y memoria RAM.</p>
+        </article>
+
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">🛡️</div>
+          <h3>Antivirus y Seguridad</h3>
+          <p>Eliminación completa de malware, troyanos y publicidad invasiva. Instalación y configuración de antivirus oficiales (<strong>ESET NOD32, Kaspersky o Windows Defender</strong>).</p>
+        </article>
+
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">💾</div>
+          <h3>Respaldo de Información</h3>
+          <p>Antes de formatear tu equipo, respaldamos tus fotos, videos, documentos y carpetas importantes para que no pierdas absolutamente ningún archivo personal.</p>
+        </article>
+
+        <article class="tarjeta-angular">
+          <div class="icono-servicio">🌐</div>
+          <h3>Soporte Técnico General</h3>
+          <p>Solución de errores de sistema, pantallas azules, fallos de conexión Wi-Fi, configuración de impresoras y asistencia remota rápida mediante AnyDesk o TeamViewer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE COMBOS / PAQUETES -->
+  <section class="seccion seccion-oscura" id="combos">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <span class="subtitulo-seccion">AHORRA CON NUESTROS PACKS</span>
+        <h2>Combos de Soporte Técnico</h2>
+        <p>Elige el paquete que mejor se adapte a lo que tu computadora necesita hoy.</p>
+      </div>
+
+      <div class="grid-combos">
+        <!-- Combo 1 -->
+        <div class="tarjeta-combo">
+          <span class="tag-combo">MANTENIMIENTO</span>
+          <h3>Pack Optimización Turbo</h3>
+          <p class="desc-combo">Ideal si tu PC funciona pero está lenta o llena de basura.</p>
+          <ul>
+            <li>✅ Limpieza de archivos temporales y registro</li>
+            <li>✅ Aceleración de arranque de Windows</li>
+            <li>✅ Eliminación de virus y malware</li>
+            <li>✅ Configuración de Antivirus</li>
+          </ul>
+          <a href="#" class="btn-secundario btn-ancho btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, me interesa el Pack Optimización Turbo.">
+            Solicitar Pack Turbo
+          </a>
+        </div>
+
+        <!-- Combo 2 (Destacado) -->
+        <div class="tarjeta-combo combo-destacado">
+          <div class="cinta-popular">⭐ EL MÁS PEDIDO</div>
+          <span class="tag-combo">TODO INCLUIDO</span>
+          <h3>Pack Formateo Total</h3>
+          <p class="desc-combo">Dejamos tu computadora o laptop lista desde cero.</p>
+          <ul>
+            <li>✅ Respaldo previo de tus archivos personales</li>
+            <li>✅ Formateo + Windows 10 u 11 (o versión elegida)</li>
+            <li>✅ Instalación completa de Drivers oficiales</li>
+            <li>✅ Paquete Office + programas esenciales</li>
+            <li>✅ Antivirus instalado y configurado</li>
+          </ul>
+          <a href="#" class="btn-neon btn-ancho btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, quiero contratar el Pack Formateo Total.">
+            Solicitar Pack Total
+          </a>
+        </div>
+
+        <!-- Combo 3 -->
+        <div class="tarjeta-combo">
+          <span class="tag-combo">ONLINE / EXPRESS</span>
+          <h3>Soporte Remoto Express</h3>
+          <p class="desc-combo">Atención inmediata sin salir de casa vía AnyDesk.</p>
+          <ul>
+            <li>✅ Instalación de programas u Office a distancia</li>
+            <li>✅ Limpieza de virus y optimización online</li>
+            <li>✅ Solución de errores de Windows o impresoras</li>
+            <li>✅ Atención rápida en el mismo día</li>
+          </ul>
+          <a href="#" class="btn-secundario btn-ancho btn-whatsapp-directo" data-mensaje="Hola JBC SYSTEMS, necesito Soporte Remoto Express por AnyDesk.">
+            Pedir Soporte Remoto
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN COTIZADOR INTERACTIVO -->
+  <section class="seccion" id="cotizador">
+    <div class="contenedor">
+      <div class="caja-cotizador">
+        <div class="encabezado-seccion">
+          <span class="subtitulo-seccion">ARMA TU PEDIDO</span>
+          <h2>Cotizador Rápido por WhatsApp</h2>
+          <p>Marca los servicios que necesitas, selecciona el tipo de equipo y envía tu solicitud en un clic.</p>
+        </div>
+
+        <form id="formCotizador" class="form-cotizador">
+          <div class="grupo-campo">
+            <label>1. ¿Qué servicios necesitas? (Marca uno o varios)</label>
+            <div class="opciones-check">
+              <label class="item-check">
+                <input type="checkbox" name="servicio" value="Formateo e instalación de Windows" checked />
+                <span>🪟 Formateo e instalación de Windows</span>
+              </label>
+              <label class="item-check">
+                <input type="checkbox" name="servicio" value="Respaldo de archivos personales" />
+                <span>💾 Respaldo de archivos antes de formatear</span>
+              </label>
+              <label class="item-check">
+                <input type="checkbox" name="servicio" value="Instalación de Office y aplicaciones" checked />
+                <span>📦 Instalación de Office y aplicaciones</span>
+              </label>
+              <label class="item-check">
+                <input type="checkbox" name="servicio" value="Optimización y aceleración de PC" />
+                <span>⚡ Optimización y aceleración de PC</span>
+              </label>
+              <label class="item-check">
+                <input type="checkbox" name="servicio" value="Instalación de Antivirus" checked />
+                <span>🛡️ Instalación de Antivirus</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="fila-campos">
+            <div class="grupo-campo">
+              <label for="tipoEquipo">2. Tipo de equipo</label>
+              <select id="tipoEquipo">
+                <option value="Laptop">Laptop / Notebook</option>
+                <option value="PC de Escritorio">PC de Escritorio</option>
+                <option value="All-in-One">PC Todo en Uno (All-in-One)</option>
+              </select>
+            </div>
+
+            <div class="grupo-campo">
+              <label for="modalidad">3. Modalidad de atención</label>
+              <select id="modalidad">
+                <option value="Presencial / A domicilio">Presencial / A domicilio</option>
+                <option value="Soporte Remoto (AnyDesk)">Soporte Remoto (AnyDesk)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grupo-campo">
+            <label for="detalleExtra">4. Detalles adicionales (Opcional)</label>
+            <input type="text" id="detalleExtra" placeholder="Ej: Quiero Windows 10 Pro, mi laptop es Lenovo..." />
+          </div>
+
+          <div class="acciones-cotizador">
+            <button type="submit" class="btn-neon">📲 Enviar Cotización por WhatsApp</button>
+            <button type="button" class="btn-secundario" id="btnCopiarTexto">📋 Copiar Mensaje</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN GARANTÍA Y CONFIANZA -->
+  <section class="seccion seccion-oscura" id="garantia">
+    <div class="contenedor">
+      <div class="grid-garantias">
+        <div class="item-garantia">
+          <div class="icono-garantia">🔒</div>
+          <h4>Privacidad Total</h4>
+          <p>Tus fotos, documentos y cuentas personales se manejan con estricta confidencialidad.</p>
+        </div>
+        <div class="item-garantia">
+          <div class="icono-garantia">⚙️</div>
+          <h4>Drivers Originales</h4>
+          <p>Instalamos los controladores exactos de tu placa, video, audio y Wi-Fi para máximo rendimiento.</p>
+        </div>
+        <div class="item-garantia">
+          <div class="icono-garantia">🤝</div>
+          <h4>Garantía de Soporte</h4>
+          <p>Si tienes alguna duda después de entregar tu equipo, te asistimos sin costo adicional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PREGUNTAS FRECUENTES (FAQ) -->
+  <section class="seccion" id="faq">
+    <div class="contenedor contenedor-angosto">
+      <div class="encabezado-seccion">
+        <span class="subtitulo-seccion">DUDAS COMUNES</span>
+        <h2>Preguntas Frecuentes</h2>
+      </div>
+
+      <div class="acordeon">
+        <div class="acordeon-item">
+          <button class="acordeon-titulo">¿Pierdo mis fotos o archivos al formatear mi computadora? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>No. Si solicitas el respaldo previo, copiamos todas tus carpetas (Escritorio, Documentos, Imágenes, Descargas) en una unidad segura antes de formatear y luego las devolvemos a su lugar.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button class="acordeon-titulo">¿Qué versión de Windows me conviene instalar? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>Evaluamos la memoria RAM y el procesador de tu equipo. Para equipos modernos con disco SSD recomendamos Windows 10 u 11; para laptops o PCs con pocos recursos instalamos versiones ligeras optimizadas para que trabajen fluidas.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button class="acordeon-titulo">¿Cuánto tiempo demora el servicio completo? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>Un formateo completo con instalación de Windows, drivers, Office y antivirus toma aproximadamente entre 1 hora y media y 2 horas, dependiendo de la velocidad de tu disco y la cantidad de archivos a respaldar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer class="footer">
+    <div class="contenedor footer-contenido">
+      <div>
+        <strong class="footer-marca">JBC <span class="texto-purpura">SYSTEMS</span></strong>
+        <p>Soluciones Tecnológicas Inteligentes &lt;/&gt; — Soporte Técnico de PC y Laptops.</p>
+      </div>
+      <p class="copyright">© 2026 JBC SYSTEMS. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Enlace a nuestra lógica en JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

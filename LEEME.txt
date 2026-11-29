@@ -1,0 +1,11 @@
+# JBC SYSTEMS — Sitio Web de Soporte Técnico
+
+Este paquete contiene los 3 archivos limpios sin la barra superior de configuración:
+
+1. `index.html`: Estructura completa de la página (cabecera, portada, servicios, combos, cotizador y preguntas frecuentes).
+2. `styles.css`: Estilos visuales con estética neón oscura, colores púrpura/cian y diseño adaptable a celulares.
+3. `script.js`: Interactividad para WhatsApp, cotizador dinámico y acordeón FAQ.
+
+## Cómo personalizar tu número y logo:
+1. Abre `script.js` y cambia `"51999999999"` en la línea `const NUMERO_WHATSAPP = "51999999999";` por tu número real con código de país.
+2. Guarda tu imagen de logotipo como `logo.png` en esta misma carpeta y reemplaza los bloques `<svg>...</svg>` dentro de `#logoNavbar` y `#contenedorLogoPrincipal` en `index.html` por `<img src="logo.png" alt="JBC SYSTEMS">`.
